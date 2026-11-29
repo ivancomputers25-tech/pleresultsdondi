@@ -1,1 +1,23 @@
-
+{
+  "name": "PLE Results Dondi",
+  "short_name": "PLE Results",
+  "description": "PLE Results Manager for Dondi - Check and manage PLE results, school performance and pupil records.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b5ed7",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
